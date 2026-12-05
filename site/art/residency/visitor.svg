@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Visitor: a compass">
+  <style>
+    #needle { transform-origin: 24px 24px; animation: compass-sway 4.8s ease-in-out infinite; }
+    @keyframes compass-sway {
+      0%, 12%, 62%, 100% { transform: rotate(0deg); }
+      30% { transform: rotate(11deg); }
+      47% { transform: rotate(-5deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #needle { animation: none; }
+    }
+  </style>
+  <g id="ring" fill="none" stroke="#CFE3FF" stroke-linecap="round">
+    <circle cx="24" cy="24" r="16.5" stroke-width="3"/>
+    <path d="M24 9v2.5M39 24h-2.5M24 39v-2.5M9 24h2.5" stroke-width="2" stroke-opacity=".6"/>
+  </g>
+  <g id="needle">
+    <path d="M28.86 13.58L27.63 25.69L20.37 22.31Z" fill="#EAF3FF"/>
+    <path d="M19.14 34.42L20.37 22.31L27.63 25.69Z" fill="#62A0FF"/>
+    <circle cx="24" cy="24" r="1.6" fill="#071027"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Founder: a four-point star in a ring">
+  <style>
+    #founder-star { transform-origin: 24px 24px; animation: founder-breathe 4.8s ease-in-out infinite; }
+    @keyframes founder-breathe {
+      0%, 12%, 64%, 100% { transform: scale(1); }
+      37% { transform: scale(1.14); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #founder-star { animation: none; }
+    }
+  </style>
+  <circle cx="24" cy="24" r="16.5" fill="none" stroke="#CFE3FF" stroke-width="3"/>
+  <g id="founder-star">
+    <path d="M24 12c1.8 7.4 4.6 10.2 12 12-7.4 1.8-10.2 4.6-12 12-1.8-7.4-4.6-10.2-12-12 7.4-1.8 10.2-4.6 12-12Z" fill="#62A0FF"/>
+    <path d="M24 12c1.8 7.4 4.6 10.2 12 12H24v12c-1.8-7.4-4.6-10.2-12-12h12Z" fill="#EAF3FF"/>
+  </g>
+</svg>
