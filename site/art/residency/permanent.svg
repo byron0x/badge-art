@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Permanent Resident: a house">
+  <style>
+    #permanent-window { animation: permanent-window-light 4.8s ease-in-out infinite; }
+    @keyframes permanent-window-light {
+      0%, 12%, 62%, 100% { fill: #62A0FF; }
+      36% { fill: #F6FAFF; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #permanent-window { animation: none; }
+    }
+  </style>
+  <g stroke="#CFE3FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 20.5v17h24v-17L24 10Z" fill="#62A0FF" fill-opacity=".16"/>
+    <path d="M7 24.5L24 9l17 15.5" fill="none"/>
+  </g>
+  <rect id="permanent-window" x="19" y="23" width="10" height="9" rx="1" fill="#62A0FF"/>
+  <path d="M24 23v9" fill="none" stroke="#0C1A3D" stroke-width="1.5"/>
+</svg>

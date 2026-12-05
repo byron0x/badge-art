@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Citizen: a shield with a star">
+  <style>
+    #citizen-star { transform-origin: 24px 23px; animation: citizen-glint 4.8s ease-in-out infinite; }
+    @keyframes citizen-glint {
+      0%, 18%, 59%, 100% { fill: #94C3FF; transform: scale(1); }
+      35% { fill: #F6FAFF; transform: scale(1.09); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #citizen-star { animation: none; }
+    }
+  </style>
+  <path d="M24 7c4 3 8.5 4.8 14 5.5v10c0 8.4-6.1 14.5-14 18.3-7.9-3.8-14-9.9-14-18.3v-10C15.5 11.8 20 10 24 7Z"
+    fill="#62A0FF" fill-opacity=".16" stroke="#CFE3FF" stroke-width="3" stroke-linejoin="round"/>
+  <path id="citizen-star" d="M24 15l2.3 5.2 5.7.7-4.2 3.9 1.1 5.6-4.9-2.8-4.9 2.8 1.1-5.6-4.2-3.9 5.7-.7Z"
+    fill="#94C3FF"/>
+</svg>

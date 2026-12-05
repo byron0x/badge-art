@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Level 2: two of three chevrons lit"
+  fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    #step-1 { animation: level-2-pulse 4.8s ease-in-out infinite; }
+    #step-2 { animation: level-2-pulse 4.8s ease-in-out .86s infinite; }
+    @keyframes level-2-pulse {
+      0%, 6%, 24%, 100% { stroke: #EAF3FF; filter: none; }
+      15% { stroke: #F6FAFF; filter: drop-shadow(0 0 1.5px #94C3FF); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #step-1, #step-2 { animation: none; }
+    }
+  </style>
+  <path id="step-1" d="M11 38.5L24 29.5L37 38.5" stroke="#EAF3FF"/>
+  <path id="step-2" d="M11 28.5L24 19.5L37 28.5" stroke="#EAF3FF"/>
+  <path id="step-3" d="M11 18.5L24 9.5L37 18.5" stroke="#94C3FF" stroke-opacity=".3"/>
+</svg>
