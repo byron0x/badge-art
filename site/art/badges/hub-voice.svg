@@ -9,18 +9,18 @@
     }
     .voice-left { animation: speak-left 6s ease-in-out infinite; }
     @keyframes speak-left {
-      0%, 36%, 50%, 100% { d: path("M51 60V54"); }
-      43% { d: path("M51 60V49"); }
+      0%, 36%, 50%, 100% { stroke-dasharray: 6 32; }
+      43% { stroke-dasharray: 11 32; }
     }
     .voice-center { animation: speak-center 6s ease-in-out infinite; }
     @keyframes speak-center {
-      0%, 43%, 57%, 100% { d: path("M60 60V50"); }
-      50% { d: path("M60 60V45"); }
+      0%, 43%, 57%, 100% { stroke-dasharray: 10 32; }
+      50% { stroke-dasharray: 15 32; }
     }
     .voice-right { animation: speak-right 6s ease-in-out infinite; }
     @keyframes speak-right {
-      0%, 50%, 64%, 100% { d: path("M69 60V52"); }
-      57% { d: path("M69 60V47"); }
+      0%, 50%, 64%, 100% { stroke-dasharray: 8 32; }
+      57% { stroke-dasharray: 13 32; }
     }
     @media (prefers-reduced-motion: reduce) {
       #sheen path, .voice-left, .voice-center, .voice-right { animation: none; }
@@ -72,8 +72,8 @@
   </g>
   <g id="glyph" fill="none" stroke="#EAF3FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <path d="M46 41h28a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H58L46 81v-9a7 7 0 0 1-7-7V48a7 7 0 0 1 7-7Z" fill="#62A0FF" fill-opacity=".22"/>
-    <path class="voice-left" d="M51 60v-6"/>
-    <path class="voice-center" d="M60 60v-10"/>
-    <path class="voice-right" d="M69 60v-8"/>
+    <path class="voice-left" d="M51 60v-11" stroke-dasharray="6 32"/>
+    <path class="voice-center" d="M60 60v-15" stroke-dasharray="10 32"/>
+    <path class="voice-right" d="M69 60v-13" stroke-dasharray="8 32"/>
   </g>
 </svg>

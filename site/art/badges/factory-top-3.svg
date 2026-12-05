@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Factory top 3: a gear above a podium">
+  <defs>
+    <radialGradient id="g-glow">
+      <stop offset="0" stop-color="#62A0FF" stop-opacity=".42"/>
+      <stop offset=".7" stop-color="#62A0FF" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#62A0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g-plate" x1=".25" y1="0" x2=".75" y2="1">
+      <stop offset="0" stop-color="#1F4FB8" stop-opacity=".92"/>
+      <stop offset=".42" stop-color="#0C1A3D" stop-opacity=".96"/>
+      <stop offset=".8" stop-color="#071027"/>
+      <stop offset="1" stop-color="#02050D"/>
+    </linearGradient>
+    <linearGradient id="g-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6FAFF" stop-opacity=".95"/>
+      <stop offset=".3" stop-color="#CFE3FF" stop-opacity=".55"/>
+      <stop offset=".62" stop-color="#94C3FF" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#62A0FF" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="g-sheen" x1="25" y1="25" x2="39" y2="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EAF3FF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#EAF3FF" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#EAF3FF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c-plate">
+      <path d="M64 9.31L101.9 31.19A8 8 0 0 1 105.9 38.12L105.9 81.88A8 8 0 0 1 101.9 88.81L64 110.69
+        A8 8 0 0 1 56 110.69L18.1 88.81A8 8 0 0 1 14.1 81.88L14.1 38.12A8 8 0 0 1 18.1 31.19L56 9.31
+        A8 8 0 0 1 64 9.31Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    #sheen path { animation: factory-top-3-sheen 6s ease-in-out infinite; }
+    #factory-top-3-gear { transform-origin: 60px 50px; animation: factory-top-3-turn 6s ease-in-out infinite; }
+    @keyframes factory-top-3-sheen {
+      0%, 32%, 100% { transform: translate(0, 0); opacity: 1; }
+      21% { transform: translate(80px, 80px); opacity: 1; }
+      22% { transform: translate(80px, 80px); opacity: 0; }
+      23% { transform: translate(0, 0); opacity: 0; }
+    }
+    @keyframes factory-top-3-turn {
+      0%, 34% { transform: rotate(0deg); }
+      64%, 100% { transform: rotate(36deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #sheen path, #factory-top-3-gear { animation: none; }
+    }
+  </style>
+  <circle id="glow" cx="60" cy="60" r="60" fill="url(#g-glow)"/>
+  <path id="plate" d="M64 9.31L101.9 31.19A8 8 0 0 1 105.9 38.12L105.9 81.88A8 8 0 0 1 101.9 88.81L64 110.69
+    A8 8 0 0 1 56 110.69L18.1 88.81A8 8 0 0 1 14.1 81.88L14.1 38.12A8 8 0 0 1 18.1 31.19L56 9.31
+    A8 8 0 0 1 64 9.31Z" fill="url(#g-plate)"/>
+  <g id="sheen" clip-path="url(#c-plate)">
+    <path d="M-15 65L65-15L79-1L-1 79Z" fill="url(#g-sheen)"/>
+  </g>
+  <g id="rim" fill="none">
+    <path d="M64 9.31L101.9 31.19A8 8 0 0 1 105.9 38.12L105.9 81.88A8 8 0 0 1 101.9 88.81L64 110.69
+      A8 8 0 0 1 56 110.69L18.1 88.81A8 8 0 0 1 14.1 81.88L14.1 38.12A8 8 0 0 1 18.1 31.19L56 9.31
+      A8 8 0 0 1 64 9.31Z" stroke="url(#g-rim)" stroke-width="2"/>
+    <path d="M63.25 13.88L98.32 34.12A6.5 6.5 0 0 1 101.57 39.75L101.57 80.25A6.5 6.5 0 0 1 98.32 85.88L63.25 106.12
+      A6.5 6.5 0 0 1 56.75 106.12L21.68 85.88A6.5 6.5 0 0 1 18.43 80.25L18.43 39.75A6.5 6.5 0 0 1 21.68 34.12
+      L56.75 13.88A6.5 6.5 0 0 1 63.25 13.88Z" stroke="#CFE3FF" stroke-opacity=".14"/>
+  </g>
+  <g id="glyph" fill="none" stroke="#EAF3FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g id="factory-top-3-gear">
+      <path d="M57.56 42.49L58.36 42.27L58.50 39.31L61.50 39.31L61.64 42.27L
+          62.44 42.49L63.21 42.78L65.07 40.46L67.50 42.23L65.87 44.71L
+          66.39 45.36L66.84 46.05L69.71 45.27L70.64 48.12L67.86 49.17L
+          67.90 50.00L67.86 50.83L70.64 51.88L69.71 54.73L66.84 53.95L
+          66.39 54.64L65.87 55.29L67.50 57.77L65.07 59.54L63.21 57.22L
+          62.44 57.51L61.64 57.73L61.50 60.69L58.50 60.69L58.36 57.73L
+          57.56 57.51L56.79 57.22L54.93 59.54L52.50 57.77L54.13 55.29L
+          53.61 54.64L53.16 53.95L50.29 54.73L49.36 51.88L52.14 50.83L
+          52.10 50.00L52.14 49.17L49.36 48.12L50.29 45.27L53.16 46.05L
+          53.61 45.36L54.13 44.71L52.50 42.23L54.93 40.46L56.79 42.78Z"/>
+      <circle cx="60" cy="50" r="3.25"/>
+    </g>
+    <path d="M38.5 81V71H52V65.5H68V74H81.5V81Z" fill="#62A0FF" fill-opacity=".3"/>
+    <path d="M52 71V81M68 74V81"/>
+  </g>
+</svg>
