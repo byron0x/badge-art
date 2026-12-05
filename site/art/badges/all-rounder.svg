@@ -13,7 +13,7 @@
       63%, 100% { stroke-dashoffset: -40; }
     }
     @media (prefers-reduced-motion: reduce) {
-      * { animation: none; }
+      #sheen path, #all-rounder-ring { animation: none; }
     }
   </style>
   <defs>

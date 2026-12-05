@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="First bug: a beetle with two feelers">
+  <style>
+    #sheen path { animation: sheen-pass 6s ease-in-out infinite; }
+    @keyframes sheen-pass {
+      0%, 32%, 100% { transform: translate(0, 0); opacity: 1; }
+      21% { transform: translate(80px, 80px); opacity: 1; }
+      22% { transform: translate(80px, 80px); opacity: 0; }
+      23% { transform: translate(0, 0); opacity: 0; }
+    }
+    .first-bug-feeler-left { transform-origin: 56px 46px; animation: feel-left 6s ease-in-out infinite; }
+    .first-bug-feeler-right { transform-origin: 64px 46px; animation: feel-right 6s ease-in-out infinite; }
+    @keyframes feel-left {
+      0%, 34%, 64%, 100% { transform: rotate(0deg); }
+      46% { transform: rotate(-21deg); }
+    }
+    @keyframes feel-right {
+      0%, 34%, 64%, 100% { transform: rotate(0deg); }
+      46% { transform: rotate(21deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #sheen path, .first-bug-feeler-left, .first-bug-feeler-right { animation: none; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="g-glow">
+      <stop offset="0" stop-color="#62A0FF" stop-opacity=".42"/>
+      <stop offset=".7" stop-color="#62A0FF" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#62A0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g-plate" x1=".25" y1="0" x2=".75" y2="1">
+      <stop offset="0" stop-color="#1F4FB8" stop-opacity=".92"/>
+      <stop offset=".42" stop-color="#0C1A3D" stop-opacity=".96"/>
+      <stop offset=".8" stop-color="#071027"/>
+      <stop offset="1" stop-color="#02050D"/>
+    </linearGradient>
+    <linearGradient id="g-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6FAFF" stop-opacity=".95"/>
+      <stop offset=".3" stop-color="#CFE3FF" stop-opacity=".55"/>
+      <stop offset=".62" stop-color="#94C3FF" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#62A0FF" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="g-sheen" x1="25" y1="25" x2="39" y2="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EAF3FF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#EAF3FF" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#EAF3FF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c-plate">
+      <path d="M64 9.31L101.9 31.19A8 8 0 0 1 105.9 38.12L105.9 81.88A8 8 0 0 1 101.9 88.81L64 110.69
+        A8 8 0 0 1 56 110.69L18.1 88.81A8 8 0 0 1 14.1 81.88L14.1 38.12A8 8 0 0 1 18.1 31.19L56 9.31
+        A8 8 0 0 1 64 9.31Z"/>
+    </clipPath>
+  </defs>
+  <circle id="glow" cx="60" cy="60" r="60" fill="url(#g-glow)"/>
+  <path id="plate" d="M64 9.31L101.9 31.19A8 8 0 0 1 105.9 38.12L105.9 81.88A8 8 0 0 1 101.9 88.81L64 110.69
+    A8 8 0 0 1 56 110.69L18.1 88.81A8 8 0 0 1 14.1 81.88L14.1 38.12A8 8 0 0 1 18.1 31.19L56 9.31
+    A8 8 0 0 1 64 9.31Z" fill="url(#g-plate)"/>
+  <g id="sheen" clip-path="url(#c-plate)">
+    <path d="M-15 65L65-15L79-1L-1 79Z" fill="url(#g-sheen)"/>
+  </g>
+  <g id="rim" fill="none">
+    <path d="M64 9.31L101.9 31.19A8 8 0 0 1 105.9 38.12L105.9 81.88A8 8 0 0 1 101.9 88.81L64 110.69
+      A8 8 0 0 1 56 110.69L18.1 88.81A8 8 0 0 1 14.1 81.88L14.1 38.12A8 8 0 0 1 18.1 31.19L56 9.31
+      A8 8 0 0 1 64 9.31Z" stroke="url(#g-rim)" stroke-width="2"/>
+    <path d="M63.25 13.88L98.32 34.12A6.5 6.5 0 0 1 101.57 39.75L101.57 80.25A6.5 6.5 0 0 1 98.32 85.88L63.25 106.12
+      A6.5 6.5 0 0 1 56.75 106.12L21.68 85.88A6.5 6.5 0 0 1 18.43 80.25L18.43 39.75A6.5 6.5 0 0 1 21.68 34.12
+      L56.75 13.88A6.5 6.5 0 0 1 63.25 13.88Z" stroke="#CFE3FF" stroke-opacity=".14"/>
+  </g>
+  <g id="glyph" fill="none" stroke="#EAF3FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 56l-5-3-3-4M49 63h-8M50 69l-5 3-2 4M70 56l5-3 3-4M71 63h8M70 69l5 3 2 4"/>
+    <path class="first-bug-feeler-left" d="M56 46Q54 41 50 39"/>
+    <path class="first-bug-feeler-right" d="M64 46Q66 41 70 39"/>
+    <path d="M53 51C53 42 67 42 67 51"/>
+    <path d="M60 49C67 49 71 53 71 60v5c0 8-5 14-11 14s-11-6-11-14v-5c0-7 4-11 11-11Z"
+      fill="#62A0FF" fill-opacity=".27"/>
+    <path d="M50 57q10-5 20 0M60 55v21"/>
+  </g>
+</svg>

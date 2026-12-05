@@ -14,7 +14,7 @@
       46% { stroke-dasharray: 32 40; stroke-dashoffset: 34; }
     }
     @media (prefers-reduced-motion: reduce) {
-      * { animation: none; }
+      #sheen path, #first-task-check { animation: none; }
     }
   </style>
   <defs>
